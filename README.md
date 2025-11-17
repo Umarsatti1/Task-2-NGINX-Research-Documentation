@@ -24,7 +24,7 @@ This project provides a complete guide to setting up and configuring NGINX web s
 - Rate limiting and connection management
 - Custom logging and monitoring
 
-### Install NGINX
+## Install NGINX
 
 ``` bash
 sudo apt update -y
