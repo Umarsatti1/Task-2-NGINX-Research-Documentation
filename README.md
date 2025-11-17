@@ -25,6 +25,7 @@ This project provides a complete guide to setting up and configuring NGINX web s
 - Custom logging and monitoring
 
 ### Install NGINX
+
 ``` bash
 sudo apt update -y
 sudo apt install nginx -y
